@@ -251,8 +251,8 @@ button.photo-link { padding: 0; width: 100%; background: transparent; font: inhe
 .news-flag-fallback path { fill: var(--accent); }
 .news-flag-fallback text { fill: var(--bg); font-family: NewsFlagSerif, Georgia, serif; font-size: 24px; font-weight: 600; font-style: italic; }
 .news-flag * { cursor: default; }
-.news-copy { flex: 1; min-width: 0; margin: 0; padding-left: 1.1rem; font-size: 1rem; line-height: 1.5; }
-.news-copy li + li { margin-top: 0.5rem; }
+.news-copy { flex: 1; min-width: 0; margin: 0; padding-left: 1.1rem; font-size: 0.96rem; line-height: 1.4; }
+.news-copy li + li { margin-top: 0.3rem; }
 .news-copy li::marker { color: var(--accent); }
 .news-copy u { text-decoration-thickness: 1px; text-underline-offset: 0.18em; cursor: text; }
 /* Travel only: do not change the Conference Moments layout. */
